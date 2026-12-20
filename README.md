@@ -125,13 +125,8 @@ Copyright © 2025 by Om Patel | All Rights Reserved
 ## 👤 Author
 
 **Om Patel**
-- Email: omlalitpatel@gmail.com
-- Phone: +91 6351304517
-- Location: Anand, Gujarat, India
-- Facebook: [Om Patel](https://www.facebook.com/share/155ijtJfCP)
-- Telegram: [@omlalitpatel](https://t.me/omlalitpatel)
-- Instagram: [@omp___18](https://www.instagram.com/omp___18)
-
+- Email: omlalitpatel18@gmail.com
+  
 ---
 
 **Built with ❤️ using React, Three.js, and Framer Motion**
